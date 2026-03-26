@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Unit 3 Notes</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+
+<style>
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+}
+
+body{
+/* 💜 More visible purple */
+background:linear-gradient(to right,#ede9fe,#ddd6fe);
+padding:20px;
+}
+
+.container{
+max-width:900px;
+margin:auto;
+background:white;
+padding:30px;
+border-radius:12px;
+box-shadow:0 10px 25px rgba(0,0,0,0.1);
+}
+
+/* Black Heading */
+h1{
+text-align:center;
+margin-bottom:20px;
+color:#000000;
+}
+
+h2{
+margin-top:20px;
+color:#6d28d9; /* deeper purple */
+}
+
+p, li{
+font-size:14px;
+color:#374151;
+line-height:1.6;
+}
+
+ul{
+margin-left:20px;
+}
+
+/* 💜 Clearly purple cards */
+.card{
+margin-top:15px;
+padding:15px;
+border-radius:8px;
+background:#ede9fe;
+border-left:5px solid #7c3aed;
+transition:0.3s;
+}
+
+.card:hover{
+transform:translateY(-5px);
+box-shadow:0 8px 20px rgba(124,58,237,0.3);
+}
+
+/* Buttons */
+.btn-container{
+display:flex;
+justify-content:space-between;
+margin-top:30px;
+gap:10px;
+}
+
+.btn{
+flex:1;
+text-align:center;
+text-decoration:none;
+color:white;
+padding:14px;
+border-radius:12px;
+font-weight:600;
+transition:0.3s;
+}
+
+/* 🔵 Back */
+.back-btn{
+background:linear-gradient(135deg,#3b82f6,#60a5fa);
+}
+.back-btn:hover{
+background:#1e40af;
+}
+
+/* 🟢 Next */
+.next-btn{
+background:linear-gradient(135deg,#22c55e,#4ade80);
+}
+.next-btn:hover{
+background:#15803d;
+}
+
+/* Responsive */
+@media(max-width:600px){
+.btn-container{
+flex-direction:column;
+}
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>Unit 3: Multiple Access & LAN Technologies</h1>
+
+<div class="card">
+<h2>1. Random Access</h2>
+<p>
+Random access allows devices to send data freely without permission, but collisions can occur.
+</p>
+<ul>
+<li>No strict control</li>
+<li>Collision possible</li>
+<li>Examples: ALOHA, CSMA/CD</li>
+</ul>
+</div>
+
+<div class="card">
+<h2>2. Controlled Access</h2>
+<p>
+Controlled access ensures only one device transmits at a time using control mechanisms.
+</p>
+<ul>
+<li>No collisions</li>
+<li>Uses permission-based access</li>
+<li>Examples: Polling, Token Passing</li>
+</ul>
+</div>
+
+<div class="card">
+<h2>3. Channelization</h2>
+<p>
+Channelization divides a communication channel into smaller channels for multiple users.
+</p>
+<ul>
+<li>FDMA</li>
+<li>TDMA</li>
+<li>CDMA</li>
+</ul>
+</div>
+
+<div class="card">
+<h2>4. IEEE Standards</h2>
+<p>
+IEEE defines standards for networking to ensure compatibility and performance.
+</p>
+<ul>
+<li>IEEE 802.3 – Ethernet</li>
+<li>IEEE 802.11 – Wi-Fi</li>
+</ul>
+</div>
+
+<div class="card">
+<h2>5. Ethernet & Fast Ethernet</h2>
+<p>
+Ethernet is the most common LAN technology. Fast Ethernet improves speed.
+</p>
+<ul>
+<li>Ethernet: 10 Mbps</li>
+<li>Fast Ethernet: 100 Mbps</li>
+<li>Gigabit Ethernet: 1000 Mbps</li>
+</ul>
+</div>
+
+<div class="card">
+<h2>6. Wireless LANs</h2>
+<p>
+Wireless LANs allow devices to connect without cables using radio signals.
+</p>
+<ul>
+<li>Wi-Fi technology</li>
+<li>Flexible and mobile</li>
+<li>Used in homes & offices</li>
+</ul>
+</div>
+
+<div class="card">
+<h2>7. Connecting LANs & Backbone Networks</h2>
+<p>
+LANs can be connected to form larger networks using backbone networks.
+</p>
+<ul>
+<li>Backbone connects multiple LANs</li>
+<li>Improves communication</li>
+<li>Used in large organizations</li>
+</ul>
+</div>
+
+<div class="card">
+<h2>8. Virtual LANs (VLANs)</h2>
+<p>
+VLANs divide a network logically without changing physical structure.
+</p>
+<ul>
+<li>Improves security</li>
+<li>Better network management</li>
+</ul>
+</div>
+
+<div class="card">
+<h2>9. Wireless WANs, SONET, Frame Relay & ATM</h2>
+<p>
+These technologies are used for large-scale and high-speed communication.
+</p>
+<ul>
+<li>Wireless WAN – Wide area wireless communication</li>
+<li>SONET – High-speed optical network</li>
+<li>Frame Relay – Packet switching</li>
+<li>ATM – High-speed data transfer</li>
+</ul>
+</div>
+
+<!-- Buttons -->
+<div class="btn-container">
+<a href="unit2.html" class="btn back-btn">← Back</a>
+<a href="unit4.html" class="btn next-btn">Next → Unit 4</a>
+</div>
+
+</div>
+
+</body>
+</html>

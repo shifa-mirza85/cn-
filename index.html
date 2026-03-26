@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>CN Syllabus</title>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+
+<style>
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+}
+
+body{
+background:linear-gradient(to right,#eef2ff,#f8fafc);
+}
+
+header{
+background:#111827;
+color:white;
+padding:25px;
+text-align:center;
+box-shadow:0 4px 10px rgba(0,0,0,0.2);
+}
+
+header h1{
+font-size:30px;
+}
+
+.container{
+max-width:1000px;
+margin:40px auto;
+padding:20px;
+}
+
+h2{
+text-align:center;
+margin-bottom:25px;
+color:#1f2937;
+}
+
+/* TABLE DESIGN */
+table{
+width:100%;
+border-collapse:collapse;
+background:white;
+border-radius:12px;
+overflow:hidden;
+box-shadow:0 8px 20px rgba(0,0,0,0.1);
+}
+
+th{
+background:#2563eb;
+color:white;
+padding:14px;
+font-size:16px;
+text-align:center;
+}
+
+td{
+padding:14px;
+font-size:14px;
+color:#374151;
+vertical-align:top;
+}
+
+tr:nth-child(even){
+background:#f1f5f9;
+}
+
+tr:hover{
+background:#e0e7ff;
+transition:0.3s;
+}
+
+/* UNIT COLUMN */
+td:first-child{
+font-weight:600;
+text-align:center;
+color:#111827;
+width:120px;
+}
+
+footer{
+background:#111827;
+color:#d1d5db;
+text-align:center;
+padding:15px;
+margin-top:40px;
+font-size:14px;
+}
+
+/* LINKS */
+a.unit-link{
+display:inline-block;
+padding:6px 12px;
+border-radius:8px;
+background:#e0e7ff;
+color:#1d4ed8;
+font-weight:600;
+transition:all 0.3s ease;
+}
+
+a.unit-link:hover{
+background:#2563eb;
+color:#fff;
+transform:scale(1.05);
+box-shadow:0 4px 12px rgba(37,99,235,0.4);
+}
+
+/* ROW HOVER CLICK EFFECT */
+tbody tr{
+cursor:pointer;
+transition:all 0.3s ease;
+}
+
+tbody tr:hover{
+transform:scale(1.01);
+}
+
+/* STICKY HEADER */
+th{
+position:sticky;
+top:0;
+z-index:2;
+}
+
+/* FADE IN ANIMATION */
+.container{
+animation:fadeIn 1s ease-in;
+}
+
+@keyframes fadeIn{
+from{opacity:0; transform:translateY(20px);} 
+to{opacity:1; transform:translateY(0);} 
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+<h1>Computer Networks</h1>
+<p>Course Syllabus</p>
+</header>
+
+<div class="container">
+<h2>CN Syllabus </h2>
+
+<table>
+<tr>
+<th>Unit</th>
+<th>Topics</th>
+</tr>
+
+<tr>
+<td><a href="unit1.html" class="unit-link">Unit 1</a></td>
+<td>
+Introduction to Data Communication, Components (Sender, Receiver, Message, Medium, Protocol), Data Flow (Simplex, Half Duplex, Full Duplex), Network Criteria (Performance, Reliability, Security), Topologies (Mesh, Star, Bus, Ring, Hybrid), LAN, MAN, WAN, Internet, Protocols & Standards, OSI Model, TCP/IP Model
+</td>
+</tr>
+
+<tr>
+<td><a href="unit2.html" class="unit-link">Unit 2</a></td>
+<td>
+Physical Layer: Digital Transmission, Multiplexing, Transmission Media, Circuit Switched Networks, Datagram Networks, Virtual Circuit Networks, Telephone Network.<br><br>
+Data Link Layer: Block Coding, Cyclic Codes, Checksum, Framing, Flow and Error Control, Noiseless and Noisy Channels
+</td>
+</tr>
+
+<tr>
+<td><a href="unit3.html" class="unit-link">Unit 3</a></td>
+<td>
+Random Access, Controlled Access, Channelization, IEEE Standards, Ethernet, Fast Ethernet, Gigabit Ethernet, Wireless LANs, Connecting LANs, Backbone Networks, Virtual LANs, Wireless WANs, SONET, Frame Relay, ATM
+</td>
+</tr>
+
+<tr>
+<td><a href="unit4.html" class="unit-link">Unit 4</a></td>
+<td>
+Network Layer: Logical Addressing, Internetworking, Tunneling, Address Mapping, ICMP, IGMP, Forwarding, Unicast & Multicast Routing Protocols.<br><br>
+Transport Layer: Process to Process Delivery, UDP, TCP, SCTP, Data Traffic, Congestion, Congestion Control, QoS, Integrated Services, Differentiated Services
+</td>
+</tr>
+
+<tr>
+<td><a href="unit5.html" class="unit-link">Unit 5</a></td>
+<td>
+Application Layer: Domain Name System (DNS), Electronic Mail, FTP, WWW, HTTP, SNMP, Multimedia, TELNET, Bluetooth, Firewalls.<br><br>
+Security: Basic Concepts of Cryptography, Network Security
+</td>
+</tr>
+
+</table>
+
+<script>
+// Make entire row clickable
+const rows = document.querySelectorAll("tbody tr");
+rows.forEach(row => {
+  row.addEventListener("click", () => {
+    const link = row.querySelector("a");
+    if(link) window.location = link.href;
+  });
+});
+</script>
+</div>
+
+<footer>
+<p>© 2026 Computer Networks Course | designed by shifa</p>
+</footer>
+
+</body>
+</html>

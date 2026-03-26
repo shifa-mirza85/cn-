@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Unit 2 Notes</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+
+<style>
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+}
+
+body{
+background:linear-gradient(to right,#f5f3ff,#ede9fe);
+padding:20px;
+}
+
+.container{
+max-width:900px;
+margin:auto;
+background:white;
+padding:30px;
+border-radius:12px;
+box-shadow:0 10px 25px rgba(0,0,0,0.1);
+}
+
+/* ✅ BLACK HEADING */
+h1{
+text-align:center;
+margin-bottom:20px;
+color:#000000;
+}
+
+h2{
+margin-top:20px;
+color:#2563eb;
+}
+
+p, li{
+font-size:14px;
+color:#374151;
+line-height:1.6;
+}
+
+ul{
+margin-left:20px;
+}
+
+/* 💜 Purple Cards */
+.card{
+margin-top:15px;
+padding:15px;
+border-radius:8px;
+background:#f5f3ff;
+border-left:5px solid #8b5cf6;
+transition:0.3s;
+}
+
+.card:hover{
+transform:translateY(-5px);
+box-shadow:0 8px 20px rgba(139,92,246,0.2);
+}
+
+/* Buttons */
+.btn-container{
+display:flex;
+justify-content:space-between;
+margin-top:30px;
+gap:10px;
+}
+
+.btn{
+flex:1;
+text-align:center;
+text-decoration:none;
+color:white;
+padding:14px;
+border-radius:12px;
+font-weight:600;
+transition:0.3s;
+}
+
+/* 🔵 Back Button */
+.back-btn{
+background:linear-gradient(135deg,#3b82f6,#60a5fa);
+}
+.back-btn:hover{
+background:#1e40af;
+}
+
+/* 🟢 Next Button */
+.next-btn{
+background:linear-gradient(135deg,#22c55e,#4ade80);
+}
+.next-btn:hover{
+background:#15803d;
+}
+
+/* Responsive */
+@media(max-width:600px){
+.btn-container{
+flex-direction:column;
+}
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>Unit 2: Physical & Data Link Layer</h1>
+
+<div class="card">
+<h2>1. Digital Transmission</h2>
+<p>
+Digital transmission refers to sending data in binary form (0s and 1s). It ensures accurate and reliable communication with minimal noise interference.
+</p>
+<ul>
+<li>Uses binary signals</li>
+<li>High accuracy</li>
+<li>Less affected by noise</li>
+</ul>
+</div>
+
+<div class="card">
+<h2>2. Multiplexing</h2>
+<p>
+Multiplexing is a technique used to combine multiple signals into one channel, improving efficiency and reducing cost.
+</p>
+<ul>
+<li>FDM – Frequency Division</li>
+<li>TDM – Time Division</li>
+<li>WDM – Used in fiber optics</li>
+</ul>
+</div>
+
+<div class="card">
+<h2>3. Transmission Media</h2>
+<p>
+Transmission media refers to the path through which data travels between sender and receiver.
+</p>
+<ul>
+<li>Guided: Twisted pair, coaxial, fiber optic</li>
+<li>Unguided: Radio waves, microwaves</li>
+</ul>
+</div>
+
+<div class="card">
+<h2>4. Circuit Switched Networks</h2>
+<p>
+In circuit switching, a dedicated communication path is established before data transmission begins.
+</p>
+<ul>
+<li>Used in telephone networks</li>
+<li>Fixed bandwidth</li>
+<li>Continuous connection</li>
+</ul>
+</div>
+
+<div class="card">
+<h2>5. Datagram Networks</h2>
+<p>
+Datagram networks send packets independently without establishing a fixed path.
+</p>
+<ul>
+<li>No dedicated route</li>
+<li>Packets may arrive out of order</li>
+<li>Used in the Internet</li>
+</ul>
+</div>
+
+<div class="card">
+<h2>6. Virtual Circuit Networks</h2>
+<p>
+Virtual circuits create a logical path before transmission, but do not reserve resources permanently.
+</p>
+<ul>
+<li>Logical connection</li>
+<li>Same path for packets</li>
+<li>Efficient communication</li>
+</ul>
+</div>
+
+<div class="card">
+<h2>7. Switching & Telephone Network</h2>
+<p>
+Switching helps in connecting multiple devices dynamically, commonly used in telephone systems.
+</p>
+<ul>
+<li>Central switching system</li>
+<li>Efficient routing</li>
+<li>Supports large-scale communication</li>
+</ul>
+</div>
+
+<div class="card">
+<h2>8. Data Link Layer Concepts</h2>
+<p>
+The data link layer ensures reliable and error-free communication between devices over a physical link.
+</p>
+<ul>
+<li>Block Coding – Converts data format</li>
+<li>Cyclic Codes – Detects errors</li>
+<li>Checksum – Verifies data integrity</li>
+<li>Framing – Divides data into frames</li>
+<li>Flow Control – Controls transmission speed</li>
+<li>Error Control – Detects & corrects errors</li>
+<li>Noiseless Channel – Ideal case</li>
+<li>Noisy Channel – Real-world scenario</li>
+</ul>
+</div>
+
+<!-- Buttons -->
+<div class="btn-container">
+<a href="unit1.html" class="btn back-btn">← Back</a>
+<a href="unit3.html" class="btn next-btn">Next → Unit 3</a>
+</div>
+
+</div>
+
+</body>
+</html>

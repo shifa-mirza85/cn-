@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Unit 4 Notes</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+
+<style>
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+}
+
+body{
+/* 🌤️ Sky Blue Theme */
+background:linear-gradient(to right,#e0f2fe,#bae6fd);
+padding:20px;
+}
+
+.container{
+max-width:900px;
+margin:auto;
+background:white;
+padding:30px;
+border-radius:12px;
+box-shadow:0 10px 25px rgba(0,0,0,0.1);
+}
+
+/* Black Heading */
+h1{
+text-align:center;
+margin-bottom:20px;
+color:#000000;
+}
+
+h2{
+margin-top:20px;
+color:#0284c7;
+}
+
+p, li{
+font-size:14px;
+color:#374151;
+line-height:1.6;
+}
+
+ul{
+margin-left:20px;
+}
+
+/* Sky Blue Cards */
+.card{
+margin-top:15px;
+padding:15px;
+border-radius:8px;
+background:#e0f2fe;
+border-left:5px solid #0284c7;
+transition:0.3s;
+}
+
+.card:hover{
+transform:translateY(-5px);
+box-shadow:0 8px 20px rgba(2,132,199,0.3);
+}
+
+/* Buttons */
+.btn-container{
+display:flex;
+justify-content:space-between;
+margin-top:30px;
+gap:10px;
+}
+
+.btn{
+flex:1;
+text-align:center;
+text-decoration:none;
+color:white;
+padding:14px;
+border-radius:12px;
+font-weight:600;
+transition:0.3s;
+}
+
+/* Back Button */
+.back-btn{
+background:linear-gradient(135deg,#3b82f6,#60a5fa);
+}
+.back-btn:hover{
+background:#1e40af;
+}
+
+/* Next Button */
+.next-btn{
+background:linear-gradient(135deg,#22c55e,#4ade80);
+}
+.next-btn:hover{
+background:#15803d;
+}
+
+/* Responsive */
+@media(max-width:600px){
+.btn-container{
+flex-direction:column;
+}
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>Unit 4: Network & Transport Layer</h1>
+
+<div class="card">
+<h2>1. Logical Addressing</h2>
+<p>
+Logical addressing is used to uniquely identify devices across networks using IP addresses.
+</p>
+<ul>
+<li>Uses IP addresses</li>
+<li>Supports routing</li>
+<li>Works across multiple networks</li>
+</ul>
+</div>
+
+<div class="card">
+<h2>2. Internetworking</h2>
+<p>
+Internetworking connects multiple networks to communicate as one large system.
+</p>
+<ul>
+<li>Uses routers</li>
+<li>Enables global communication</li>
+<li>Example: Internet</li>
+</ul>
+</div>
+
+<div class="card">
+<h2>3. Tunneling & Address Mapping</h2>
+<p>
+Tunneling allows data to pass securely through different networks, while address mapping translates addresses between systems.
+</p>
+<ul>
+<li>Tunneling ensures secure transfer</li>
+<li>ARP maps IP to MAC</li>
+<li>Essential for communication</li>
+</ul>
+</div>
+
+<div class="card">
+<h2>4. ICMP & IGMP</h2>
+<p>
+These are control protocols used for network management and communication.
+</p>
+<ul>
+<li>ICMP – Error reporting</li>
+<li>IGMP – Multicast communication</li>
+</ul>
+</div>
+
+<div class="card">
+<h2>5. Forwarding & Routing</h2>
+<p>
+Forwarding moves packets to the correct destination, while routing decides the best path.
+</p>
+<ul>
+<li>Unicast routing – One to one</li>
+<li>Multicast routing – One to many</li>
+<li>Efficient data delivery</li>
+</ul>
+</div>
+
+<div class="card">
+<h2>6. Transport Layer Basics</h2>
+<p>
+The transport layer provides end-to-end communication between processes.
+</p>
+<ul>
+<li>Process-to-process delivery</li>
+<li>Ensures reliability</li>
+<li>Controls data flow</li>
+</ul>
+</div>
+
+<div class="card">
+<h2>7. UDP, TCP & SCTP</h2>
+<p>
+These are transport protocols used for communication.
+</p>
+<ul>
+<li>UDP – Fast but unreliable</li>
+<li>TCP – Reliable and connection-oriented</li>
+<li>SCTP – Combines features of TCP & UDP</li>
+</ul>
+</div>
+
+<div class="card">
+<h2>8. Congestion & Control</h2>
+<p>
+Congestion occurs when network traffic exceeds capacity. Control techniques manage this situation.
+</p>
+<ul>
+<li>Avoids packet loss</li>
+<li>Improves performance</li>
+<li>Uses algorithms</li>
+</ul>
+</div>
+
+<div class="card">
+<h2>9. QoS & Network Services</h2>
+<p>
+Quality of Service (QoS) ensures reliable and efficient data delivery.
+</p>
+<ul>
+<li>Integrated Services</li>
+<li>Differentiated Services</li>
+<li>QoS in switched networks</li>
+</ul>
+</div>
+
+<!-- Buttons -->
+<div class="btn-container">
+<a href="unit3.html" class="btn back-btn">← Back</a>
+<a href="unit5.html" class="btn next-btn">Next → Unit 5</a>
+</div>
+
+</div>
+
+</body>
+</html>

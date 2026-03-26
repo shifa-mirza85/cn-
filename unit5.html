@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Unit 5 Notes</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+
+<style>
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+}
+
+body{
+background:linear-gradient(to right,#e2e8f0,#cbd5f5);
+padding:20px;
+}
+
+.container{
+max-width:900px;
+margin:auto;
+background:white;
+padding:30px;
+border-radius:12px;
+box-shadow:0 10px 25px rgba(0,0,0,0.1);
+}
+
+/* Black Heading */
+h1{
+text-align:center;
+margin-bottom:20px;
+color:#000000;
+}
+
+h2{
+margin-top:20px;
+color:#334155;
+}
+
+p, li{
+font-size:14px;
+color:#374151;
+line-height:1.6;
+}
+
+ul{
+margin-left:20px;
+}
+
+/* Cards */
+.card{
+margin-top:15px;
+padding:15px;
+border-radius:8px;
+background:#e2e8f0;
+border-left:5px solid #64748b;
+transition:0.3s;
+}
+
+.card:hover{
+transform:translateY(-5px);
+box-shadow:0 8px 20px rgba(100,116,139,0.3);
+}
+
+/* Buttons */
+.btn-container{
+display:flex;
+justify-content:space-between;
+margin-top:30px;
+gap:10px;
+}
+
+.btn{
+flex:1;
+text-align:center;
+text-decoration:none;
+color:white;
+padding:14px;
+border-radius:12px;
+font-weight:600;
+transition:0.3s;
+}
+
+/* Back Button */
+.back-btn{
+background:linear-gradient(135deg,#3b82f6,#60a5fa);
+}
+.back-btn:hover{
+background:#1e40af;
+}
+
+/* Home Button */
+.next-btn{
+background:linear-gradient(135deg,#22c55e,#4ade80);
+}
+.next-btn:hover{
+background:#15803d;
+}
+
+/* Responsive */
+@media(max-width:600px){
+.btn-container{
+flex-direction:column;
+}
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>Unit 5: Application Layer & Network Security</h1>
+
+<div class="card">
+<h2>1. Domain Name System (DNS)</h2>
+<p>
+DNS translates domain names into IP addresses, allowing users to access websites easily.
+</p>
+<ul>
+<li>Hierarchical structure</li>
+<li>Maps domain to IP</li>
+<li>Essential for internet</li>
+</ul>
+</div>
+
+<div class="card">
+<h2>2. Electronic Mail</h2>
+<p>
+Email is a method of sending and receiving digital messages over the internet.
+</p>
+<ul>
+<li>Uses SMTP, POP, IMAP</li>
+<li>Fast communication</li>
+<li>Widely used</li>
+</ul>
+</div>
+
+<div class="card">
+<h2>3. FTP</h2>
+<p>
+File Transfer Protocol is used to transfer files between systems over a network.
+</p>
+<ul>
+<li>Upload/download files</li>
+<li>Client-server model</li>
+<li>Secure login required</li>
+</ul>
+</div>
+
+<div class="card">
+<h2>4. WWW & HTTP</h2>
+<p>
+The World Wide Web uses HTTP to transfer web pages between client and server.
+</p>
+<ul>
+<li>HTTP protocol</li>
+<li>Used in browsers</li>
+<li>Stateless communication</li>
+</ul>
+</div>
+
+<div class="card">
+<h2>5. SNMP</h2>
+<p>
+SNMP monitors and manages network devices like routers and switches.
+</p>
+<ul>
+<li>Network monitoring</li>
+<li>Performance tracking</li>
+<li>Device management</li>
+</ul>
+</div>
+
+<div class="card">
+<h2>6. Multimedia & TELNET</h2>
+<p>
+Multimedia involves media content, and TELNET allows remote login to systems.
+</p>
+<ul>
+<li>Audio, video streaming</li>
+<li>Remote access</li>
+<li>Communication tools</li>
+</ul>
+</div>
+
+<div class="card">
+<h2>7. Bluetooth & Firewalls</h2>
+<p>
+Bluetooth enables short-range communication, while firewalls protect networks.
+</p>
+<ul>
+<li>Wireless device connection</li>
+<li>Security filtering</li>
+<li>Prevents unauthorized access</li>
+</ul>
+</div>
+
+<div class="card">
+<h2>8. Cryptography Basics</h2>
+<p>
+Cryptography secures information by encrypting data.
+</p>
+<ul>
+<li>Encryption & Decryption</li>
+<li>Confidentiality</li>
+<li>Data protection</li>
+</ul>
+</div>
+
+<div class="card">
+<h2>9. Network Security</h2>
+<p>
+Network security protects systems and data from cyber threats.
+</p>
+<ul>
+<li>Authentication</li>
+<li>Integrity</li>
+<li>Security protocols</li>
+</ul>
+</div>
+
+<!-- Buttons -->
+<div class="btn-container">
+<a href="unit4.html" class="btn back-btn">← Back</a>
+<a href="index.html" class="btn next-btn">🏠 Back to Home</a>
+</div>
+
+</div>
+
+</body>
+</html>

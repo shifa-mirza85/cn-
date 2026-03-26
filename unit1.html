@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Unit 1 Notes</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+
+<style>
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+}
+
+body{
+background:linear-gradient(to right,#eef2ff,#f8fafc);
+padding:20px;
+}
+
+.container{
+max-width:900px;
+margin:auto;
+background:white;
+padding:30px;
+border-radius:12px;
+box-shadow:0 10px 25px rgba(0,0,0,0.1);
+}
+
+h1{
+text-align:center;
+margin-bottom:20px;
+color:#1f2937;
+}
+
+h2{
+margin-top:20px;
+color:#2563eb;
+}
+
+p, li{
+font-size:14px;
+color:#374151;
+line-height:1.6;
+}
+
+ul{
+margin-left:20px;
+}
+
+.card{
+margin-top:15px;
+padding:15px;
+border-left:5px solid #2563eb;
+background:#f1f5f9;
+border-radius:8px;
+transition:0.3s;
+}
+
+.card:hover{
+transform:translateY(-5px);
+box-shadow:0 8px 20px rgba(0,0,0,0.15);
+}
+
+/* Buttons */
+.btn-container{
+display:flex;
+justify-content:space-between;
+margin-top:30px;
+gap:10px;
+}
+
+.btn{
+flex:1;
+text-align:center;
+text-decoration:none;
+color:white;
+padding:14px;
+border-radius:12px;
+font-weight:600;
+letter-spacing:0.5px;
+transition:all 0.3s ease;
+}
+
+/* Back Button */
+.back-btn{
+background:linear-gradient(135deg,#3b82f6,#60a5fa);
+box-shadow:0 6px 15px rgba(59,130,246,0.4);
+}
+
+.back-btn:hover{
+background:linear-gradient(135deg,#1e40af,#1d4ed8);
+transform:translateY(-3px);
+}
+
+/* Next Button */
+.next-btn{
+background:linear-gradient(135deg,#22c55e,#4ade80);
+box-shadow:0 6px 15px rgba(34,197,94,0.4);
+}
+
+.next-btn:hover{
+background:linear-gradient(135deg,#16a34a,#15803d);
+transform:translateY(-3px);
+}
+
+/* Mobile Responsive */
+@media(max-width:600px){
+.container{
+padding:20px;
+}
+
+h1{
+font-size:20px;
+}
+
+p, li{
+font-size:13px;
+}
+
+.btn-container{
+flex-direction:column;
+}
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>Unit 1: Computer Networks</h1>
+
+<div class="card">
+<h2>1. Data Communication</h2>
+<p>
+Data communication is the process of transferring data from one device to another using a communication medium such as wires, cables, or wireless signals. It is essential for connecting computers and sharing information efficiently.
+</p>
+<ul>
+<li>Sender – Device that sends data</li>
+<li>Receiver – Device that receives data</li>
+<li>Message – Information being transmitted</li>
+<li>Medium – Path used to transfer data</li>
+<li>Protocol – Rules governing communication</li>
+</ul>
+</div>
+
+<div class="card">
+<h2>2. Data Flow</h2>
+<p>
+Data flow defines how data moves between devices in a network. It determines whether communication is one-directional or bidirectional.
+</p>
+<ul>
+<li><b>Simplex:</b> One-way communication (e.g., keyboard)</li>
+<li><b>Half Duplex:</b> Two-way but one at a time (e.g., walkie-talkie)</li>
+<li><b>Full Duplex:</b> Two-way simultaneous (e.g., mobile calls)</li>
+</ul>
+</div>
+
+<div class="card">
+<h2>3. Network Criteria</h2>
+<p>
+Network criteria are used to evaluate the quality and efficiency of a network. A good network should provide fast performance, high reliability, and strong security.
+</p>
+<ul>
+<li><b>Performance:</b> Speed of data transmission</li>
+<li><b>Reliability:</b> Consistency and error handling</li>
+<li><b>Security:</b> Protection from threats and attacks</li>
+</ul>
+</div>
+
+<div class="card">
+<h2>4. Network Topologies</h2>
+<p>
+Topology refers to the arrangement of devices in a network. Different topologies offer different advantages in terms of cost, performance, and scalability.
+</p>
+<ul>
+<li><b>Mesh:</b> Every device is connected to all others</li>
+<li><b>Star:</b> All devices connect to a central hub</li>
+<li><b>Bus:</b> Single backbone cable</li>
+<li><b>Ring:</b> Circular connection</li>
+<li><b>Hybrid:</b> Combination of topologies</li>
+</ul>
+</div>
+
+<div class="card">
+<h2>5. Types of Networks</h2>
+<p>
+Networks are categorized based on their geographical coverage and size.
+</p>
+<ul>
+<li><b>LAN:</b> Small area (home, school)</li>
+<li><b>MAN:</b> Covers a city</li>
+<li><b>WAN:</b> Covers large areas (countries, internet)</li>
+</ul>
+</div>
+
+<div class="card">
+<h2>6. Protocols</h2>
+<p>
+Protocols define how data is transmitted and received across a network. They ensure proper communication between devices.
+</p>
+<ul>
+<li><b>Syntax:</b> Format of data</li>
+<li><b>Semantics:</b> Meaning of data</li>
+<li><b>Timing:</b> Speed and synchronization</li>
+</ul>
+</div>
+
+<div class="card">
+<h2>7. Network Models</h2>
+<p>
+Network models simplify communication by dividing processes into layers, making it easier to understand and implement networking systems.
+</p>
+<ul>
+<li><b>OSI Model:</b> 7-layer model</li>
+<li><b>TCP/IP Model:</b> 4-layer model used in real life</li>
+</ul>
+</div>
+
+<!-- Buttons -->
+<div class="btn-container">
+<a href="index.html" class="btn back-btn">← Back</a>
+<a href="unit2.html" class="btn next-btn">Next → Unit 2</a>
+</div>
+
+</div>
+
+</body>
+</html>
